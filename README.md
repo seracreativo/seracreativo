@@ -2,7 +2,9 @@
 
 I design products and build them: interface, front end, native apps and the backend behind them. Based in Spain.
 
-[Portfolio](https://www.seracreativo.com) · [LinkedIn](https://www.linkedin.com/in/seracreativo) · [Case studies](https://www.seracreativo.com/product)
+<a href="https://www.seracreativo.com"><img src="assets/badges/portfolio.png" alt="Portfolio" height="32"></a>
+<a href="https://www.linkedin.com/in/seracreativo"><img src="assets/badges/linkedin.png" alt="LinkedIn" height="32"></a>
+<a href="https://github.com/seracreativo"><img src="assets/badges/github.png" alt="GitHub" height="32"></a>
 
 <img src="assets/gallery.png" alt="Screens from Keyva, focusmode, ululando, SwipeRoll, Nakama and noise" width="100%">
 
@@ -27,4 +29,10 @@ Most of my work ships from private repositories. The portfolio has the full case
 
 ## Stack
 
-React, React Native, Next.js, Swift and Supabase. SwiftUI apps share one design system, and React Native ones a component library of 67 components, 45 screens and 21 flows.
+<img src="assets/badges/react.png" alt="React" height="32">
+<img src="assets/badges/react-native.png" alt="React Native" height="32">
+<img src="assets/badges/nextjs.png" alt="Next.js" height="32">
+<img src="assets/badges/swift.png" alt="Swift" height="32">
+<img src="assets/badges/supabase.png" alt="Supabase" height="32">
+
+SwiftUI apps share one design system, and React Native ones a component library of 67 components, 45 screens and 21 flows.
