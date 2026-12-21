@@ -1,4 +1,4 @@
-<img src="assets/header-v2.png" alt="Frank Sera, Design Engineer" width="100%">
+<img src="assets/header-v3.png" alt="Frank Sera, Design Engineer" width="100%">
 
 I design products and build them: interface, front end, native apps and the backend behind them. Based in Spain.
 
