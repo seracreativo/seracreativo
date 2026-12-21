@@ -1,4 +1,4 @@
-<img src="assets/header-v3.png" alt="Frank Sera, Design Engineer" width="100%">
+<img src="assets/header-v4.png" alt="Frank Sera, Design Engineer" width="100%">
 
 I design products and build them: interface, front end, native apps and the backend behind them. Based in Spain.
 
@@ -6,7 +6,7 @@ I design products and build them: interface, front end, native apps and the back
 
 ## Work
 
-<p><a href="https://www.seracreativo.com/product/ulula"><img src="assets/card-ulula-v3.png" alt="Ulula" width="49.3%"></a> <a href="https://www.seracreativo.com/product/keyva"><img src="assets/card-keyva-v3.png" alt="Keyva" width="49.3%"></a> <a href="https://www.seracreativo.com/product/focusmode"><img src="assets/card-focusmode-v3.png" alt="focusmode" width="49.3%"></a> <a href="https://www.seracreativo.com/product/swiperoll"><img src="assets/card-swiperoll-v3.png" alt="SwipeRoll" width="49.3%"></a> <a href="https://www.seracreativo.com/product/nakama"><img src="assets/card-nakama-v3.png" alt="Nakama" width="49.3%"></a> <a href="https://www.seracreativo.com/product/noise"><img src="assets/card-noise-v3.png" alt="noise" width="49.3%"></a></p>
+<p><a href="https://www.seracreativo.com/product/ulula"><img src="assets/card-ulula-v4.png" alt="Ulula" width="49.3%"></a> <a href="https://www.seracreativo.com/product/keyva"><img src="assets/card-keyva-v4.png" alt="Keyva" width="49.3%"></a> <a href="https://www.seracreativo.com/product/focusmode"><img src="assets/card-focusmode-v4.png" alt="focusmode" width="49.3%"></a> <a href="https://www.seracreativo.com/product/swiperoll"><img src="assets/card-swiperoll-v4.png" alt="SwipeRoll" width="49.3%"></a> <a href="https://www.seracreativo.com/product/nakama"><img src="assets/card-nakama-v4.png" alt="Nakama" width="49.3%"></a> <a href="https://www.seracreativo.com/product/noise"><img src="assets/card-noise-v4.png" alt="noise" width="49.3%"></a></p>
 
 Also [ideas365](https://www.seracreativo.com/product/ideas365) and more at [seracreativo.com/product](https://www.seracreativo.com/product).
 
