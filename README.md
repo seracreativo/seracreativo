@@ -6,16 +6,15 @@ I design products and build them: interface, front end, native apps and the back
 <a href="https://www.linkedin.com/in/seracreativo"><img src="assets/badges/linkedin.png" alt="LinkedIn" height="32"></a>
 <a href="https://github.com/seracreativo"><img src="assets/badges/github.png" alt="GitHub" height="32"></a>
 
-<img src="assets/gallery.png" alt="Screens from Keyva, focusmode, ululando, SwipeRoll, Nakama and noise" width="100%">
-
 ## Work
 
-| Project | What it is |
-| --- | --- |
-| [Ulula](https://www.seracreativo.com/product/ulula) | Hospitality platform in six pieces: consumer app, business app, point of sale, event check-in, kitchen display and bookings. |
-| [Keyva](https://www.seracreativo.com/product/keyva) | Mac app that stores environment variables and secrets and hands them to AI agents without exposing them. |
-| [focusmode](https://www.seracreativo.com/product/focusmode) | Tasks and focus app. |
-| [SwipeRoll](https://www.seracreativo.com/product/swiperoll), [Nakama](https://www.seracreativo.com/product/nakama), [ideas365](https://www.seracreativo.com/product/ideas365), [noise](https://www.seracreativo.com/product/noise) | Apps with their own case study. |
+<table>
+<tr><td width="50%"><a href="https://www.seracreativo.com/product/ulula"><img src="assets/card-ulula.png" alt="Ulula" width="100%"></a></td><td width="50%"><a href="https://www.seracreativo.com/product/keyva"><img src="assets/card-keyva.png" alt="Keyva" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="https://www.seracreativo.com/product/focusmode"><img src="assets/card-focusmode.png" alt="focusmode" width="100%"></a></td><td width="50%"><a href="https://www.seracreativo.com/product/swiperoll"><img src="assets/card-swiperoll.png" alt="SwipeRoll" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="https://www.seracreativo.com/product/nakama"><img src="assets/card-nakama.png" alt="Nakama" width="100%"></a></td><td width="50%"><a href="https://www.seracreativo.com/product/noise"><img src="assets/card-noise.png" alt="noise" width="100%"></a></td></tr>
+</table>
+
+Also [ideas365](https://www.seracreativo.com/product/ideas365) and more at [seracreativo.com/product](https://www.seracreativo.com/product).
 
 ## Open source
 
