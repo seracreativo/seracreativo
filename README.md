@@ -6,7 +6,7 @@ I design products and build them: interface, front end, native apps and the back
 
 ## Work
 
-<p><a href="https://www.seracreativo.com/product/ulula"><img src="assets/card-ulula-v2.png" alt="Ulula" width="48.5%"></a> <a href="https://www.seracreativo.com/product/keyva"><img src="assets/card-keyva-v2.png" alt="Keyva" width="48.5%"></a> <a href="https://www.seracreativo.com/product/focusmode"><img src="assets/card-focusmode-v2.png" alt="focusmode" width="48.5%"></a> <a href="https://www.seracreativo.com/product/swiperoll"><img src="assets/card-swiperoll-v2.png" alt="SwipeRoll" width="48.5%"></a> <a href="https://www.seracreativo.com/product/nakama"><img src="assets/card-nakama-v2.png" alt="Nakama" width="48.5%"></a> <a href="https://www.seracreativo.com/product/noise"><img src="assets/card-noise-v2.png" alt="noise" width="48.5%"></a></p>
+<p><a href="https://www.seracreativo.com/product/ulula"><img src="assets/card-ulula-v3.png" alt="Ulula" width="49.3%"></a> <a href="https://www.seracreativo.com/product/keyva"><img src="assets/card-keyva-v3.png" alt="Keyva" width="49.3%"></a> <a href="https://www.seracreativo.com/product/focusmode"><img src="assets/card-focusmode-v3.png" alt="focusmode" width="49.3%"></a> <a href="https://www.seracreativo.com/product/swiperoll"><img src="assets/card-swiperoll-v3.png" alt="SwipeRoll" width="49.3%"></a> <a href="https://www.seracreativo.com/product/nakama"><img src="assets/card-nakama-v3.png" alt="Nakama" width="49.3%"></a> <a href="https://www.seracreativo.com/product/noise"><img src="assets/card-noise-v3.png" alt="noise" width="49.3%"></a></p>
 
 Also [ideas365](https://www.seracreativo.com/product/ideas365) and more at [seracreativo.com/product](https://www.seracreativo.com/product).
 
