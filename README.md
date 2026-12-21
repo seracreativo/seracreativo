@@ -1,8 +1,10 @@
-# Frank Sera
+<img src="assets/header.png" alt="Frank Sera, Design Engineer" width="100%">
 
-Design Engineer. I design products and build them: interface, front end, native apps and the backend behind them. Based in Spain.
+I design products and build them: interface, front end, native apps and the backend behind them. Based in Spain.
 
 [Portfolio](https://www.seracreativo.com) · [LinkedIn](https://www.linkedin.com/in/seracreativo) · [Case studies](https://www.seracreativo.com/product)
+
+<img src="assets/gallery.png" alt="Screens from Keyva, focusmode, ululando, SwipeRoll, Nakama and noise" width="100%">
 
 ## Work
 
